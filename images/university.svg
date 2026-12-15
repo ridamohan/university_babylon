@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="300" viewBox="0 0 500 300">
+  <rect width="500" height="300" fill="#dceaf5"/>
+  <rect x="80" y="120" width="340" height="130" fill="#ffffff" stroke="#23476a" stroke-width="5"/>
+  <path d="M55 125 L250 35 L445 125 Z" fill="#23476a"/>
+  <rect x="220" y="165" width="60" height="85" fill="#dceaf5" stroke="#23476a" stroke-width="4"/>
+  <g fill="#8bb2d1" stroke="#23476a" stroke-width="3">
+    <rect x="110" y="155" width="45" height="45"/>
+    <rect x="175" y="155" width="30" height="35"/>
+    <rect x="295" y="155" width="30" height="35"/>
+    <rect x="345" y="155" width="45" height="45"/>
+  </g>
+  <text x="250" y="285" text-anchor="middle" font-size="22" fill="#23476a">جامعة بابل</text>
+</svg>
