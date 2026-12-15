@@ -1,37 +1,83 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>جامعة بابل - الرئيسية</title>
+  <meta name="description" content="Learn about the University of Babylon, its academic services and campus.">
+  <title>Home | University of Babylon</title>
   <link rel="stylesheet" href="css/style.css">
-  <script src="js/script.js" defer></script>
+  <script src="js/main.js" defer></script>
 </head>
 <body>
-  <header>
-    <h2>جامعة بابل</h2>
-    <nav>
-      <a href="index.html">الرئيسية</a>
-      <a href="about.html">عن الجامعة</a>
-      <a href="contact.html">اتصل بنا</a>
-    </nav>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="University of Babylon home">
+        <span class="brand-mark" aria-hidden="true">UB</span>
+        <span class="brand-name">University of Babylon<small>Knowledge · Research · Community</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="active" href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
   </header>
 
   <main>
-    <section class="welcome">
-      <h1>أهلاً بكم في جامعة بابل</h1>
-      <p>جامعة تهتم بالتعليم والبحث العلمي وخدمة المجتمع.</p>
-      <a class="button" href="about.html">اعرف أكثر</a>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Welcome to the University of Babylon</p>
+          <h1>Learn today. Shape tomorrow.</h1>
+          <p class="hero-text">A public university in Babil, Iraq, committed to education, scientific research, innovation and serving the community.</p>
+          <a class="button button-light" href="about.html">Discover our university</a>
+        </div>
+        <div class="hero-art">
+          <img src="images/campus.svg" alt="Illustration of a university campus building with trees and a central entrance">
+        </div>
+      </div>
     </section>
 
-    <section class="content">
-      <h2>مرحباً بكم</h2>
-      <p>هذا موقع بسيط للتعريف بجامعة بابل وكلياتها وبعض معلومات التواصل.</p>
+    <section class="section container" aria-labelledby="services-title">
+      <div class="section-heading">
+        <p class="eyebrow">Explore our university</p>
+        <h2 id="services-title">Learning and discovery</h2>
+        <p>Explore important areas of university life.</p>
+      </div>
+      <div class="card-grid">
+        <article class="service-card">
+          <span class="card-icon" aria-hidden="true">▤</span>
+          <h3>Academic education</h3>
+          <p>Explore academic colleges and study opportunities across a range of disciplines.</p>
+        </article>
+        <article class="service-card">
+          <span class="card-icon" aria-hidden="true">⌕</span>
+          <h3>Scientific research</h3>
+          <p>Support knowledge, research, innovation and solutions that benefit society.</p>
+        </article>
+        <article class="service-card">
+          <span class="card-icon" aria-hidden="true">◎</span>
+          <h3>Student services</h3>
+          <p>Find useful information and digital services for students and university visitors.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="facts-band">
+      <div class="container facts-content">
+        <div><strong>1991</strong><span>Year of establishment</span></div>
+        <div><strong>21</strong><span>Colleges (official website)</span></div>
+        <div><strong>Babil</strong><span>Iraq</span></div>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <p>جميع الحقوق محفوظة - جامعة بابل</p>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span class="current-year">2026</span> University of Babylon – Student project.</p>
+      <p><a href="about.html">About</a> · <a href="contact.html">Contact</a></p>
+    </div>
   </footer>
 </body>
 </html>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="title desc">
+<title id="title">University campus illustration</title>
+<desc id="desc">A blue and gold illustration of a university building, trees and a sunny sky.</desc>
+<rect width="800" height="520" rx="28" fill="#eaf2f9"/>
+<circle cx="650" cy="105" r="55" fill="#e7b85c"/>
+<path d="M0 390 Q180 330 360 390 T800 380 V520 H0Z" fill="#c7dfd2"/>
+<path d="M120 390 V220 L400 105 L680 220 V390Z" fill="#245b8f"/>
+<path d="M90 225 L400 90 L710 225" fill="none" stroke="#173b63" stroke-width="22" stroke-linejoin="round"/>
+<rect x="165" y="235" width="470" height="155" fill="#f7fbff"/>
+<rect x="350" y="275" width="100" height="115" fill="#173b63"/>
+<path d="M350 275 Q400 210 450 275" fill="#e7b85c"/>
+<g fill="#245b8f">
+<rect x="205" y="260" width="55" height="65" rx="5"/><rect x="285" y="260" width="55" height="65" rx="5"/>
+<rect x="460" y="260" width="55" height="65" rx="5"/><rect x="540" y="260" width="55" height="65" rx="5"/>
+</g>
+<g fill="#e7b85c"><rect x="215" y="270" width="35" height="45"/><rect x="295" y="270" width="35" height="45"/><rect x="470" y="270" width="35" height="45"/><rect x="550" y="270" width="35" height="45"/></g>
+<rect x="315" y="390" width="170" height="18" rx="9" fill="#173b63"/>
+<g><rect x="70" y="315" width="16" height="95" fill="#805a3b"/><circle cx="78" cy="300" r="48" fill="#4d9271"/><rect x="710" y="310" width="16" height="100" fill="#805a3b"/><circle cx="718" cy="295" r="52" fill="#4d9271"/></g>
+<path d="M0 430 Q200 405 400 430 T800 425" fill="none" stroke="#fff" stroke-width="8" opacity=".8"/>
+<text x="400" y="475" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#173b63">UNIVERSITY OF BABYLON</text>
+</svg>

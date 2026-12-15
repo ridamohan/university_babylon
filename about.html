@@ -1,38 +1,75 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>عن الجامعة</title>
+  <meta name="description" content="About the University of Babylon, its vision and mission.">
+  <title>About | University of Babylon</title>
   <link rel="stylesheet" href="css/style.css">
-  <script src="js/script.js" defer></script>
+  <script src="js/main.js" defer></script>
 </head>
 <body>
-  <header>
-    <h2>جامعة بابل</h2>
-    <nav>
-      <a href="index.html">الرئيسية</a>
-      <a href="about.html">عن الجامعة</a>
-      <a href="contact.html">اتصل بنا</a>
-    </nav>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="University of Babylon home">
+        <span class="brand-mark" aria-hidden="true">UB</span>
+        <span class="brand-name">University of Babylon<small>Knowledge · Research · Community</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a class="active" href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
   </header>
 
   <main>
-    <section class="content">
-      <h1>عن جامعة بابل</h1>
-      <img class="university-image" src="images/university.svg" alt="رسم توضيحي لمبنى جامعة">
-      <p>جامعة بابل جامعة حكومية عراقية تقع في محافظة بابل، وتضم كليات بتخصصات مختلفة.</p>
-      <h2>أهداف الجامعة</h2>
-      <ul>
-        <li>توفير التعليم للطلبة.</li>
-        <li>تشجيع البحث العلمي.</li>
-        <li>خدمة المجتمع وتطويره.</li>
-      </ul>
+    <section class="page-banner">
+      <div class="container">
+        <p class="eyebrow">Get to know us</p>
+        <h1>About the University</h1>
+        <p>Education, research and community partnership in Babil, Iraq.</p>
+      </div>
+    </section>
+
+    <section class="section container about-grid">
+      <div>
+        <h2>Who we are</h2>
+        <p>The University of Babylon is a public university located in Babil Governorate in central Iraq, near the Euphrates River. It was established in 1991 and includes colleges and academic departments serving a wide range of fields.</p>
+        <p>The university works to provide a supportive environment for learning and research, develop students' skills and contribute to the needs of society.</p>
+        <h2>Our vision</h2>
+        <p>To become a smart global university with a knowledge-based environment, sustainability and a leading community partnership.</p>
+        <h2>Our mission</h2>
+        <p>To provide a high-quality educational and research environment that encourages creativity, innovation and entrepreneurship, and prepares graduates to contribute to sustainable development.</p>
+      </div>
+      <figure class="about-figure">
+        <img src="images/campus.svg" alt="Illustration representing the University of Babylon campus">
+        <figcaption>A campus-inspired illustration for this student project.</figcaption>
+      </figure>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Our priorities</p>
+          <h2>What we work for</h2>
+        </div>
+        <ul class="priority-list">
+          <li>Providing a supportive environment for teaching and learning.</li>
+          <li>Encouraging scientific research and innovation.</li>
+          <li>Building partnerships with universities and research institutions.</li>
+          <li>Contributing to sustainability and community development.</li>
+        </ul>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <p>جميع الحقوق محفوظة - جامعة بابل</p>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span class="current-year">2026</span> University of Babylon – Student project.</p>
+      <p><a href="index.html">Home</a> · <a href="contact.html">Contact</a></p>
+    </div>
   </footer>
 </body>
 </html>
